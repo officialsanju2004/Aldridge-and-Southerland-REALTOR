@@ -29,7 +29,7 @@ const Navbar = () => {
                     <span className="text-white font-display font-bold text-2xl">T</span>
                   </div>
               <span className="text-2xl font-display font-bold text-dark-900">
-           The Home <span className="text-primary-400">Hunter Team</span>
+           The Blackwelder Team<span className="text-primary-400">- eXp Realty</span>
               </span>
             </Link>
 
