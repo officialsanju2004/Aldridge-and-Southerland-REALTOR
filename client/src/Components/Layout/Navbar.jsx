@@ -26,10 +26,10 @@ const Navbar = () => {
             {/* Logo */}
             <Link to="/" className="flex items-center space-x-2">
                <div className="w-12 h-12 bg-primary-600 rounded-xl flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
-                    <span className="text-white font-display font-bold text-2xl">T</span>
+                    <span className="text-white font-display font-bold text-2xl">A</span>
                   </div>
               <span className="text-2xl font-display font-bold text-dark-900">
-              Texas Flat <span className="text-primary-400">Fee Realtors</span>
+              Allen <span className="text-primary-400">Tate Realtors</span>
               </span>
             </Link>
 
